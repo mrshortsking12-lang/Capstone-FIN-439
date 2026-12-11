@@ -1,0 +1,4 @@
+PASS baseline DCF, entry ceiling, allocation and frozen JSON
+PASS local HTTP startup and rendered baseline
+PASS mismatched price date blocks allocation
+PASS manual review route accepts matching quote and blocks altered quote with test fixtures

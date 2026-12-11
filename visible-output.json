@@ -1,0 +1,57 @@
+{
+  "price_date": "2025-12-31",
+  "evidence_cutoff": "2026-08-06",
+  "price_usd_per_share": 79.82,
+  "wacc": 0.08466250000000002,
+  "terminal_growth": 0.025,
+  "terminal_roic": 0.12,
+  "drivers_by_scenario": {
+    "downside": {
+      "clubs": -0.02,
+      "balls": 0.01,
+      "other": 0.0,
+      "margin": 0.445,
+      "days": 185.0,
+      "capex": 0.04,
+      "erp": 1.5
+    },
+    "base": {
+      "clubs": 0.06,
+      "balls": 0.045,
+      "other": 0.025,
+      "margin": 0.477,
+      "days": 166.0,
+      "capex": 0.035,
+      "erp": 1.0
+    },
+    "upside": {
+      "clubs": 0.09,
+      "balls": 0.06,
+      "other": 0.04,
+      "margin": 0.495,
+      "days": 160.0,
+      "capex": 0.035,
+      "erp": 1.0
+    }
+  },
+  "value_usd_per_share": {
+    "downside": 25.288316604778707,
+    "base": 40.87996803915247,
+    "upside": 48.55667028031435
+  },
+  "base_terminal_value_share_of_ev": 0.7752978429287694,
+  "entry_ceiling_usd_per_share": 32.70397443132198,
+  "downside_loss_fraction": 0.6831832046507302,
+  "risk_capped_candidate_weight": 0.014637362177415337,
+  "screened_weight": 0.0,
+  "reserve_weight": 1.0,
+  "portfolio_stress_loss_fraction": 0.0,
+  "policy": {
+    "margin_of_safety": 0.2,
+    "issuer_cap": 0.05,
+    "max_portfolio_stress_loss": 0.01,
+    "min_reserve": 0.03
+  },
+  "screen_action": "Watch / defer GOLF",
+  "system_status": "Revise before decision use"
+}
